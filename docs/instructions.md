@@ -20,3 +20,7 @@ docker rm -f legacy_mssql
 docker rmi mcr.microsoft.com/mssql/server:2022-latest
 docker volume rm mssql_data
 rm -rf ~/.cache/huggingface/hub/models--BAAI--bge-m3
+
+
+#PHASE 1
+-sop ingestion
