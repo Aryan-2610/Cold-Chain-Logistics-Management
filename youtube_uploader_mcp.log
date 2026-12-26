@@ -1,0 +1,20 @@
+[DEBUG] Registering tool: authenticate
+
+[DEBUG] Registering tool: accesstoken
+
+[DEBUG] Registering tool: channels
+
+[DEBUG] Registering tool: refreshtoken
+
+[DEBUG] Registering tool: upload_video
+
+[DEBUG] Registering tool: update_video
+
+[DEBUG] Registering tool: list_videos
+
+[DEBUG] Registering tool: check_job_status
+
+[INFO] beforeAny: initialize, 2, &{{initialize {<nil>}} {2025-11-25 {map[] <nil> <nil>} {antigravity-client v1.0.0}}}
+
+[INFO] beforeAny: tools/list, 3, &{{{tools/list {<nil>}} {}}}
+
