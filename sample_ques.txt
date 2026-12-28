@@ -1,0 +1,6 @@
+Find any active shipments near Los Angeles (Latitude ~33.8, Longitude ~-118.2), check the local weather there, and tell me if the current cargo temperature violates the SOP for fresh perishables.
+
+
+I'm a new dispatcher on the night shift. Can you quickly explain the difference between a Tier 1 and Tier 2 escalation?
+
+What is the exact port congestion index in Miami right now, and what does the SOP say we should do about it?

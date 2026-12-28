@@ -24,3 +24,8 @@ rm -rf ~/.cache/huggingface/hub/models--BAAI--bge-m3
 
 #PHASE 1
 -sop ingestion
+
+
+
+##run
+./venv/bin/python src/orchestrator.py
